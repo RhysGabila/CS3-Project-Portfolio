@@ -15,10 +15,10 @@ If you were going to create a program for this process, what things would the pr
 
 | No. | Object | Description |
 |:---:|---|---|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
+| 1 |Clearance| What is updated and edited through other objects.|
+| 2 | Student|Views the clearance whether they are cleared or not. |
+| 3 | Faculty/Staff |Updates the clearance if the students are cleared or not. If not yet cleared, they give a remark to the students. |
+| 4 | Advisor | Updates clearance for students and controls interface on required offices or units. |
 | 5 | | |
 | 6 | | |
 | 7 | | |
@@ -145,10 +145,11 @@ Determine how your identified classes are related to one another.
 
 | No. | Class 1 | Relationship | Class 2 | Why are they related? |
 |:---:|---|---|---|---|
-| 1 | | | | |
-| 2 | | | | |
-| 3 | | | | |
-| 4 | | | | |
+| 1 | Advisor | Inheritance | 
+Faculty/Staff | Advisor is a specialized type of Faculty/Staff that shares staff credentials and clearance-signing abilities while adding section-level monitoring and interface controls |
+| 2 |Student | Composition | Clearance | Each Student owns a dedicated Clearance record for the school year; the clearance record has no standalone purpose without the student it belongs to. |
+| 3 | Faculty/Staff | Association | Clearance | Faculty/Staff members interact with a student's Clearance to check requirements, add remarks, and sign off on their respective offices. |
+| 4 | Advisor | Aggregation | Student | An Advisor manages a group/roster of Student objects belonging to their section, though those students exist independently in the school system. |
 | 5 | | | | |
 | 6 | | | | |
 
