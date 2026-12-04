@@ -34,7 +34,7 @@ Your diagram should include:
 | Relationship | Explanation |
 |---|---|
 | Inheritance (Advisor --> FacultyStaff) | Advisor is a specialized subclass of FacultyStaff. It inherits standard staff attributes (staff_id, name, department_office, offices_available) and signing methods while adding section-specific oversight capabilities |
-| Composition (Student 1 $\blacklozenge\!\!\!-\!\!\!-$ 1 Clearance) | Each Student strictly owns one Clearance record (1 to 1) for the school year. Because it is a composition relationship, the Clearance object cannot exist independently without the Student it belongs to. |
+| Composition (Student 1 $\blacklozenge\----$ 1 Clearance) | Each Student strictly owns one Clearance record (1 to 1) for the school year. Because it is a composition relationship, the Clearance object cannot exist independently without the Student it belongs to. |
 | Association (FacultyStaff 1..* $---$ 1..* Clearance) | Multiple FacultyStaff members interact with multiple student Clearance records (1..* to 1..*) to inspect obligations, log missing requirement remarks, and sign off on their respective offices. |
 | Aggregation (Advisor 1 $\diamond\!\!\!-\!\!\!-$ 1..* Student) | One Advisor oversees a roster of one or more Student objects (1 to 1..*) within their advisory section, though students continue to exist independently in the school system. |
 
