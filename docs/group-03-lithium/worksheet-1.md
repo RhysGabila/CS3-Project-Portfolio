@@ -8,7 +8,7 @@
 
 | Information                | Details |
 | -------------------------- | ------- |
-| **Proposed Project Title** |         |
+| **Proposed Project Title** |    PSHS-DRC Online Automated Clearance Tracker     |
 | **Team Members**           | 1. Kaj Arvin P. Pancho     |
 |      | 2. Rhys Fredric G. Gabila  |
 |       | 3. Heshei D. Fernandez     |
