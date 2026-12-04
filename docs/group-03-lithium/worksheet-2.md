@@ -81,44 +81,71 @@ Analyze the attributes and methods of each identified class.
 
 ### Class No. 1
 
-**Class Name:** __________________________________
+**Class Name:** _____________________Student_____________
 
-**Purpose:**  
+**Purpose:**  Represents a student using the system to monitor clearance progress and missing requirements.
 __________________________________________________
 
 #### Attributes
 
 | Attribute | Description |
 |---|---|
-| | |
-| | |
-| | |
+| Student id | - Unique identification number of the student. |
+| Name | - Full name of the student. |
+| Section | - Year level & section of the student. |
 | | |
 
 #### Methods
 
 | Method Name | What does it do? |
 |---|---|
-| | |
-| | |
-| | |
+| display_info(): | - Displays student profile details. |
+| view_clearance(): | - Displays current clearance status across all offices. |
+| receive_notificiation(): | - Alerts students about missing requirements. |
 | | |
 
 ---
 
 ### Class No. 2
 
-**Class Name:** __________________________________
+**Class Name:** _________________Faculty/Staff________________
 
-**Purpose:**  
+**Purpose:**  Represents office staff/teachers responsible for checking requirements and signing clearances.
 __________________________________________________
 
 #### Attributes
 
 | Attribute | Description |
 |---|---|
-| | |
-| | |
+| staff_id | - Unique employee ID. |
+| Name |  - Name of faculty/staff member.|
+| Department_office | - Department of the office member. |
+| offices_available | - Boolean flag indicating if office is open/available. |
+
+#### Methods
+
+| Method Name | What does it do? |
+|---|---|
+| update_office_status(): | - Toggles office availability/queue status. |
+| sign_clearance(): | - Marks a specific student’s clearance as cleared. |
+| add_missing_requirements(): | - Flags missing items/remarks for a student. |
+|  |  |
+
+---
+
+### Class No. 3
+
+**Class Name:** _________________Advisor________________
+
+**Purpose:**  Represents a section adviser who oversees class-wide clearance progress, verifies final submissions, and manages required office checklists.
+__________________________________________________
+
+#### Attributes
+
+| Attribute | Description |
+|---|---|
+| advisory_section | - The specific grade and section handled by the adviser. |
+| section_student_list |  - List of student objects under the adviser's section. |
 | | |
 | | |
 
@@ -126,10 +153,38 @@ __________________________________________________
 
 | Method Name | What does it do? |
 |---|---|
-| | |
-| | |
-| | |
-| | |
+| review_section_clearance(): | - Displays an overview of which students in the advisory section are cleared or still pending. |
+| verify_final_clearance(): | - Confirms all required office sign-offs are complete and approves the student's final clearance. |
+| configure_required_offices(): | - Sets or updates the list of offices/units required on the clearance interface. |
+|  |  |
+
+---
+
+### Class No. 4
+
+**Class Name:** _________________Clearance________________
+
+**Purpose:**  Represents a student's digital clearance record containing office sign-offs, missing requirements, and overall completion status.
+__________________________________________________
+
+#### Attributes
+
+| Attribute | Description |
+|---|---|
+| clearance_id | - Unique identifier for the student's clearance record. |
+| Student_id |  - Links the clearance record to a specific student. |
+| Office_signoffs | - Dictionary/list tracking each required office and whether it is cleared. |
+| Missing_requirements | - List of lacking requirements or remarks added by faculty/staff. |
+| is_fully_cleared | - Boolean flag indicating whether all required offices have signed off. |
+
+#### Methods
+
+| Method Name | What does it do? |
+|---|---|
+| update_office_status(): | - Marks a specific office as cleared or not cleared on the record. |
+| add_remark(): | - Appends a missing requirement or note from a faculty/staff member. |
+| check_completion(): | - Checks if all required offices are cleared and updates “is_fully_cleared”. |
+|  |  |
 
 ---
 
