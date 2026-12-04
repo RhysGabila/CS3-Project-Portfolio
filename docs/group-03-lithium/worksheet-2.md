@@ -48,10 +48,10 @@ Determine how your identified objects interact with one another.
 
 | No. | Object 1 | Interacts | Object 2 |
 |:---:|---|---|---|
-| 1 | | | |
-| 2 | | | |
-| 3 | | | |
-| 4 | | | |
+| 1 |Student |Views |Clearance |
+| 2 |Faculty/Staff |Updates & edits |Clearance |
+| 3 |Advisor |Updates & controls interface |Clearance |
+| 4 |Faculty/Staff |Notifies/updates |Student |
 | 5 | | | |
 | 6 | | | |
 | 7 | | | |
