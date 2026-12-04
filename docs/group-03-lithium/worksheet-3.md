@@ -24,9 +24,10 @@ Your diagram should include:
 
 | Class | What does it represent? | Why is it needed? |
 |---|---|---|
-|  |  |  |
-|  |  |  |
-|  |  |  |
+| Student | Represents a scholar undergoing the end-of-year clearance process. | Allows students to view their profile, track real-time sign-off progress across offices, and receive automated notifications about missing requirements. |
+| FacultyStaff | Represents teachers and office personnel responsible for verifying student obligations | Enables staff to broadcast real-time office signing availability, flag lacking requirements with remarks, and digitally sign off on student clearances. |
+| Advisor | Represents a section adviser overseeing a specific class | Provides section-level oversight so advisers can configure required offices on the interface, monitor section-wide progress, and grant final clearance approval. |
+| Clearance | Represents a student's digital clearance record | Acts as the central digital checklist storing per-office sign-off statuses, lacking requirement remarks, and overall completion state. |
 
 #### B. Explain Your Relationships
 
