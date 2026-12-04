@@ -200,8 +200,7 @@ Determine how your identified classes are related to one another.
 
 | No. | Class 1 | Relationship | Class 2 | Why are they related? |
 |:---:|---|---|---|---|
-| 1 | Advisor | Inheritance | 
-Faculty/Staff | Advisor is a specialized type of Faculty/Staff that shares staff credentials and clearance-signing abilities while adding section-level monitoring and interface controls |
+| 1 | Advisor | Inheritance | Faculty/Staff | Advisor is a specialized type of Faculty/Staff that shares staff credentials and clearance-signing abilities while adding section-level monitoring and interface controls |
 | 2 |Student | Composition | Clearance | Each Student owns a dedicated Clearance record for the school year; the clearance record has no standalone purpose without the student it belongs to. |
 | 3 | Faculty/Staff | Association | Clearance | Faculty/Staff members interact with a student's Clearance to check requirements, add remarks, and sign off on their respective offices. |
 | 4 | Advisor | Aggregation | Student | An Advisor manages a group/roster of Student objects belonging to their section, though those students exist independently in the school system. |
