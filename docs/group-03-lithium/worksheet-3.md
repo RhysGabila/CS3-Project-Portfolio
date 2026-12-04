@@ -16,6 +16,7 @@ Your diagram should include:
 - Multiplicity/cardinality, where appropriate
 
 ---
+<img width="1376" height="768" alt="65b725b6-147c-4241-985c-1c329d296f81" src="https://github.com/user-attachments/assets/113babc6-79e4-45c4-b159-6fb7aba7b6c7" />
 
 ### 2. Explain Your Class Diagram
 
